@@ -1,0 +1,23 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Local data and generated outputs (keep folder structure via .gitkeep if desired)
+data/*
+!data/.gitkeep
+*.parquet
+
+# OS and editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store

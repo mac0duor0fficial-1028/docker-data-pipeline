@@ -1,0 +1,24 @@
+# Ignore local data files (mounted at runtime via docker-compose.yml)
+data/
+*.csv
+*.parquet
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Git and editor files
+.git/
+.gitignore
+.vscode/
+.idea/
+*.swp
+
