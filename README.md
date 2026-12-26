@@ -80,5 +80,6 @@ To remove containers **and** reset the database volume:
 ```bash
 docker compose down -v
 ```
+---
 
-This project is open source under the MIT Licensing
+This project is open source under the [MIT Licensing](LICENSE)
